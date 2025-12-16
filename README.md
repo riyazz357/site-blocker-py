@@ -1,8 +1,8 @@
-# 🚫 Focus Mode: Website Blocker (Day 11)
+# 🚫 Focus Mode: Website Blocker
 
 A Python script that temporarily blocks access to distracting websites by modifying the operating system's `hosts` file. It redirects specified URLs to `localhost` (127.0.0.1) during working hours.
 
-**Part of the "15 Days, 15 Projects" Challenge.**
+
 
 ## 🚀 Features
 
